@@ -34,6 +34,6 @@ Most days I'm in Verilog, HLS, Vivado and Vitis, with Python, PyTorch and Brevit
 
 ### The way here
 
-<img src="images/places.svg" width="100%" alt="Dakahlia 2021, started a math club. Alexandria since 2022, E-JUST. Fukuoka 2025, exchange semester. Thuwal this winter, KAUST.">
+<img src="images/places.svg" width="100%" alt="Dakahlia STEM High School until 2022. Alexandria since 2022, E-JUST. Fukuoka 2025 to 2026, Kyushu University, exchange semester. Thuwal this winter, KAUST.">
 
 If one of these questions is yours too, write to me: [alaa.essa@ejust.edu.eg](mailto:alaa.essa@ejust.edu.eg) or [LinkedIn](https://www.linkedin.com/in/alaa-mohamed-86b924284/).
